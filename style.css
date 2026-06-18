@@ -1,0 +1,228 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* พื้นหลัง */
+body{
+    min-height: 100vh;
+    background: linear-gradient(135deg,#ff6a00,#ee0979);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+/* กล่องหลัก */
+.container{
+    width: 100%;
+    max-width: 900px;
+    background: #ffffff;
+    border-radius: 25px;
+    padding: 35px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    animation: fadeIn 0.8s ease;
+}
+
+
+/* โลโก้ */
+.logo{
+    width: 90px;
+    height: 90px;
+    margin: auto;
+    border-radius: 50%;
+    background: linear-gradient(135deg,#ff6a00,#ff3d00);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 45px;
+    box-shadow: 0 8px 20px rgba(255,90,0,.4);
+}
+
+/* หัวข้อ */
+h1{
+    text-align: center;
+    margin-top: 15px;
+    font-size: 45px;
+    color: #222;
+}
+
+.subtitle{
+    text-align: center;
+    color: #777;
+    margin: 10px 0 30px;
+    font-size: 18px;
+}
+
+/* การ์ด */
+.card{
+    background: #faf7f7;
+    border-radius: 18px;
+    padding: 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.08);
+}
+
+.card h3,
+.card label{
+    color: #333;
+    font-size: 22px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.card small{
+    color: #888;
+}
+
+/* ===== ระบบดาว ===== */
+
+.stars{
+    margin-top: 15px;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 15px;
+}
+
+/* ซ่อน radio */
+.stars input{
+    display: none;
+}
+
+/* กล่องคะแนน */
+.stars label{
+    background: #fff;
+    border: 2px solid #ddd;
+    border-radius: 15px;
+    text-align: center;
+    padding: 18px 10px;
+    cursor: pointer;
+    transition: .3s;
+    font-size: 22px;
+    box-shadow: 0 3px 8px rgba(0,0,0,.08);
+}
+
+.stars label span{
+    display: block;
+    margin-top: 10px;
+    font-size: 16px;
+    color: #555;
+    font-weight: bold;
+}
+
+/* เมื่อเอาเมาส์ชี้ */
+.stars label:hover{
+    transform: translateY(-5px);
+    border-color: #ff5b00;
+    box-shadow: 0 8px 18px rgba(255,90,0,.3);
+}
+
+/* เมื่อเลือก */
+.stars input:checked + label{
+    background: linear-gradient(135deg,#ff6a00,#ff0058);
+    color: white;
+    border-color: #ff6a00;
+    transform: scale(1.05);
+}
+
+.stars input:checked + label span{
+    color: white;
+}
+
+
+/* Dropdown */
+select,
+textarea{
+    width: 100%;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 12px;
+    border: 2px solid #ddd;
+    font-size: 16px;
+}
+
+select:focus,
+textarea:focus{
+    outline: none;
+    border-color: #ff6a00;
+}
+
+/* ข้อเสนอแนะ */
+textarea{
+    height: 120px;
+    resize: none;
+}
+
+
+/* ปุ่มส่ง */
+button{
+    width: 100%;
+    margin-top: 15px;
+    padding: 18px;
+    border: none;
+    border-radius: 40px;
+    background: linear-gradient(90deg,#ff6a00,#ff0058);
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(255,50,80,.4);
+}
+
+
+/* ข้อความสำเร็จ */
+#success{
+    display: none;
+    text-align: center;
+    margin-top: 20px;
+    color: #00a652;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+/* Animation */
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ===== มือถือ ===== */
+@media(max-width: 768px){
+
+    .container{
+        padding: 20px;
+    }
+
+    h1{
+        font-size: 32px;
+    }
+
+    .stars{
+        grid-template-columns: 1fr;
+    }
+
+    .card h3,
+    .card label{
+        font-size: 18px;
+    }
+
+    button{
+        font-size: 18px;
+    }
+}

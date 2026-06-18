@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canteen Feedback Pro</title>
+
+    <!-- เชื่อม CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- โลโก้ -->
+    <div class="logo">
+        🍽️
+    </div>
+
+    <h1>Canteen Feedback</h1>
+    <p class="subtitle">
+        ช่วยประเมินคุณภาพอาหารและการบริการ
+    </p>
+
+
+    <form id="feedbackForm">
+
+        <!-- คะแนนอาหาร -->
+        <div class="card">
+
+            <h3>🍛 คุณภาพอาหาร</h3>
+            <small>กรุณาให้คะแนน 1 - 5 ดาว</small>
+
+            <div class="stars">
+
+                <input type="radio" id="star1" name="food" value="1">
+                <label for="star1">
+                    ⭐<br>
+                    <span>1<br>แย่มาก</span>
+                </label>
+
+                <input type="radio" id="star2" name="food" value="2">
+                <label for="star2">
+                    ⭐⭐<br>
+                    <span>2<br>พอใช้</span>
+                </label>
+
+                <input type="radio" id="star3" name="food" value="3">
+                <label for="star3">
+                    ⭐⭐⭐<br>
+                    <span>3<br>ปานกลาง</span>
+                </label>
+
+                <input type="radio" id="star4" name="food" value="4">
+                <label for="star4">
+                    ⭐⭐⭐⭐<br>
+                    <span>4<br>ดี</span>
+                </label>
+
+                <input type="radio" id="star5" name="food" value="5">
+                <label for="star5">
+                    ⭐⭐⭐⭐⭐<br>
+                    <span>5<br>ดีมาก</span>
+                </label>
+
+            </div>
+
+        </div>
+
+
+        <!-- ความสะอาด -->
+        <div class="card">
+
+            <label>
+                🧹 ความสะอาด
+            </label>
+
+            <select name="clean">
+                <option>ดีมาก</option>
+                <option>ดี</option>
+                <option>พอใช้</option>
+                <option>ควรปรับปรุง</option>
+            </select>
+
+        </div>
+
+
+        <!-- การบริการ -->
+        <div class="card">
+
+            <label>
+                👨‍🍳 การบริการ
+            </label>
+
+            <select name="service">
+                <option>ยอดเยี่ยม</option>
+                <option>ดี</option>
+                <option>พอใช้</option>
+                <option>ควรปรับปรุง</option>
+            </select>
+
+        </div>
+
+
+        <!-- ราคา -->
+        <div class="card">
+
+            <label>
+                💰 ความเหมาะสมของราคา
+            </label>
+
+            <select name="price">
+                <option>คุ้มค่า</option>
+                <option>เหมาะสม</option>
+                <option>แพง</option>
+            </select>
+
+        </div>
+
+
+        <!-- ข้อเสนอแนะ -->
+        <div class="card">
+
+            <label>
+                💬 ข้อเสนอแนะเพิ่มเติม
+            </label>
+
+            <textarea 
+            name="comment"
+            placeholder="กรุณาแสดงความคิดเห็น...">
+            </textarea>
+
+        </div>
+
+
+        <!-- ปุ่มส่ง -->
+        <button type="submit">
+            🚀 ส่งแบบประเมิน
+        </button>
+
+
+        <div id="success">
+            ❤️ ขอบคุณสำหรับความคิดเห็นของคุณ
+        </div>
+
+    </form>
+
+
+</div>
+
+
+<!-- เชื่อม JavaScript -->
+<script src="script.js"></script>
+
+</body>
+
+</html>
